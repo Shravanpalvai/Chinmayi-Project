@@ -4,7 +4,7 @@
 2) jaksd fksajfd **Finish** button
 ## Prequsite
 1) test the update
-## Installation Steps
+## Installation Steps ( windows OS)
  
 1. Download the application installer.
 2. Run the installer.
