@@ -13,3 +13,5 @@
 # Installation steps
 1) sajfjasdhfsad
 2) installation guide
+# Note
+ENsure you have windows OS
